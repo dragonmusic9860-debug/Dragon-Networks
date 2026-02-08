@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dragon WiFi</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0d47a1, #1976d2);
+      text-align: center;
+      padding: 40px;
+      color: #fff;
+    }
+    .box {
+      background: #ffffff;
+      color: #333;
+      padding: 30px;
+      border-radius: 14px;
+      max-width: 420px;
+      margin: auto;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+    h1 {
+      color: #0d47a1;
+      margin-bottom: 10px;
+    }
+    .dragon {
+      font-size: 48px;
+    }
+    p {
+      font-size: 15px;
+      margin: 8px 0;
+    }
+    .btn {
+      display: block;
+      margin-top: 15px;
+      padding: 12px;
+      background: #0d47a1;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    .btn.whatsapp {
+      background: #25d366;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <div class="dragon">🐉</div>
+    <h1>Dragon WiFi</h1>
+    <p>You are now connected!</p>
+    <p>Fast • Reliable • Affordable Internet</p>
+
+    <a class="btn" href="https://www.google.com">Start Browsing</a>
+    <a class="btn whatsapp" href="https://wa.me/254743877616">
+      Need Help? WhatsApp Us
+    </a>
+  </div>
+</body>
+</html>
